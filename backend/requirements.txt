@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic
+sentence-transformers
+faiss-cpu
+numpy
+google-generativeai
+slowapi
+python-dotenv
+sqlalchemy
+psycopg2-binary
+redis
+celery
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
